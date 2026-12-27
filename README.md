@@ -62,3 +62,4 @@ Set your metric values in Font Properties before drawing anything, and save a te
 Fontcreator Home 15 is a product of High-Logic B.V. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Names, versions and feature behavior belong to their respective owners.
 
 <!-- m:60c7d58efd -->
+
